@@ -1,0 +1,31 @@
+:root {
+  /* Colores - Fondos */
+  --color-bg-primary: #0a0e1a;
+  --color-bg-secondary: #0f1729;
+
+  /* Colores - Marca */
+  --color-primary: #1e3a8a;
+  --color-accent: #3b82f6;
+
+  /* Colores - Texto */
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+
+  /* Colores - Bordes */
+  --color-border: #1e293b;
+
+  /* Tipografía */
+  --font-family-base: "Inter", sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 2rem;
+  --font-size-2xl: 3rem;
+
+  /* Espaciados */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+}
