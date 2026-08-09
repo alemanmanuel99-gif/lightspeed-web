@@ -32,6 +32,12 @@
   font-weight: 800;
   color: var(--color-accent);
   margin-bottom: var(--spacing-xs);
+  transition: text-shadow 0.2s ease;
+}
+
+.process__step:hover .process__number {
+  text-shadow: 0 0 20px rgba(251, 191, 36, 0.7);
+  color: var(--color-accent-yellow);
 }
 
 .process__step-title {

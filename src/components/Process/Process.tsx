@@ -2,22 +2,22 @@ import './Process.css'
 
 const steps = [
   {
-    number: '01',
+    number: '1',
     title: 'Descubrimiento',
     description: 'Analizamos tus objetivos, negocio y necesidades técnicas.',
   },
   {
-    number: '02',
+    number: '2',
     title: 'Diseño',
     description: 'Creamos bocetos y prototipos visuales para tu aprobación.',
   },
   {
-    number: '03',
+    number: '3',
     title: 'Desarrollo',
     description: 'Construimos el producto con código limpio y escalable.',
   },
   {
-    number: '04',
+    number: '4',
     title: 'Lanzamiento y Soporte',
     description: 'Publicamos tu proyecto y damos mantenimiento continuo.',
   },

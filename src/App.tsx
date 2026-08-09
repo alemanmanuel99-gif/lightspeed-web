@@ -7,10 +7,12 @@ import Testimonials from './components/Testimonials/Testimonials'
 import About from './components/About/About'
 import Contact from './components/Contact/Contact'
 import Footer from './components/Footer/Footer'
+import './App.css'
 
 function App() {
   return (
     <div className="app">
+      <div className="app__vignette" />
       <Header />
       <Hero />
       <Services />
