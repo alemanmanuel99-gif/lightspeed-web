@@ -27,7 +27,11 @@ function Header() {
           <a href="#portfolio" className="header__link" onClick={closeMenu}>Portafolio</a>
           <a href="#process" className="header__link" onClick={closeMenu}>Proceso</a>
           <a href="#about" className="header__link" onClick={closeMenu}>Nosotros</a>
-          <a href="#contact" className="header__link" onClick={closeMenu}>Contacto</a>
+          <a href="https://wa.me/523332184842"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="header__link"
+  onClick={closeMenu}>Contacto</a>
         </nav>
       </div>
     </header>

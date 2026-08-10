@@ -5,8 +5,9 @@ import Portfolio from './components/Portfolio/Portfolio'
 import Process from './components/Process/Process'
 import Testimonials from './components/Testimonials/Testimonials'
 import About from './components/About/About'
-import Contact from './components/Contact/Contact'
+/*import Contact from './components/Contact/Contact'*/
 import Footer from './components/Footer/Footer'
+import WhatsAppButton from './components/WhatsAppButton/WhatsAppButton'
 import './App.css'
 
 function App() {
@@ -20,8 +21,9 @@ function App() {
       <Process />
       <Testimonials />
       <About />
-      <Contact />
+      {/* <Contact /> */}
       <Footer />
+      <WhatsAppButton />
     </div>
   )
 }

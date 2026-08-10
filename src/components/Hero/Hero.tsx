@@ -21,7 +21,10 @@ function Hero() {
           En Lightspeed construimos sitios y aplicaciones modernas,
           rápidas y a la vanguardia, diseñadas para hacer crecer tu negocio.
         </p>
-        <a href="#contact" className="hero__cta">
+        <a href="https://wa.me/523332184842"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="hero__cta">
           Solicita tu proyecto
         </a>
       </div>
