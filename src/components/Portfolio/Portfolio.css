@@ -60,3 +60,22 @@
   line-height: 1.6;
   padding: var(--spacing-xs) var(--spacing-sm) var(--spacing-sm);
 }
+.portfolio__link {
+  display: inline-block;
+  padding: 0 var(--spacing-sm) var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-accent-yellow);
+  text-decoration: none;
+  transition: text-shadow 0.2s ease;
+}
+
+.portfolio__link:hover {
+  text-shadow: 0 0 15px rgba(251, 191, 36, 0.6);
+}
+.portfolio__image {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
